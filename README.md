@@ -36,17 +36,6 @@ Other Tools: Jenkins, Octopus, ELK stack, Okta
 
 ---
 
-## 🌟 Featured Projects
-Hotel Management API 
-Client: Hotels Association 
-- Developed hotel booking APIs and integrated SMS/email notification services. 
-Government Data Systems 
-Client: Ministry of Finance, Trade and Export Promotion Center 
-- Implemented microservices and data processing pipelines for secure and efficient 
-operations. 
-Migrant Resource System 
-Client: Foreign Employment Promotion Board (FEPB) 
-- Built content management services to connect migrant workers with resources.
 
 ---
 
