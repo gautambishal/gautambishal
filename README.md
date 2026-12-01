@@ -19,6 +19,7 @@ I’m a **Software Engineer** passionate about building scalable systems and exp
 - 🏗️ **Java Development**: Spring Boot, microservices, secure APIs, and enterprise solutions.
 - ☁️ **Cloud & DevOps**: AWS, Kubernetes, Docker, Helm, CI/CD pipelines.
 - 📦 **Scalable Architectures**: Designing systems for high performance and reliability.
+<a href="https://www.toptal.com/developers/resume/bishal-gautam#5j52OD">Hire me on Toptal</a>
 
 ---
 
